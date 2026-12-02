@@ -1,5 +1,5 @@
 <div align="center">
-<img src="logo/butu.png" alt="Butu Logo" width="128" />
+<img src="logo/butu.png" alt="Butu Logo" width="240" />
 
 
 # Butu
