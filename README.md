@@ -1,5 +1,7 @@
 <img width="1536" height="1024" alt="butu" src="https://github.com/user-attachments/assets/067cb8ba-e31c-4fe4-b358-ccddd32ba8ac" /><div align="center">
 <img src="logo/butu.png" alt="Butu Logo" width="128" />
+
+
 # Butu
 
 **A dynamic charging pill for the GNOME Shell top panel.**
